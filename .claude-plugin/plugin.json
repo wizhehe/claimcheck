@@ -1,0 +1,6 @@
+{
+  "name": "claimcheck",
+  "version": "0.1.0",
+  "description": "Independent browser runtime referee that verifies AI agents' 'done/fixed' claims.",
+  "license": "MIT"
+}
